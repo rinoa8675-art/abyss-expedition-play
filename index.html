@@ -12,11 +12,18 @@
 <link rel="icon" href="./icon.svg">
 <title>심연 원정대</title>
 <meta name="claude:search" content="심연 원정대는 모바일 가로 화면용 3D 웹 RPG입니다. 주인공과 동료 4명으로 5인 파티를 꾸려 던전을 돌며 장비를 모으고, 전략과 포지션을 정해 보스를 공략합니다. 해 질 녘 마을과 횃불이 타는 던전이 3D로 그려지며, 레이드 공략 게임이나 던전 크롤러와 비슷합니다.">
-  <script type="module" crossorigin src="./assets/index-BuvusLD5.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DF61Vbsj.css">
+  <script type="module" crossorigin src="./assets/index-C3i6uOrU.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BkmnK2Ha.css">
+<style>html[data-lang=zh] *{word-break:normal!important}</style>
 </head>
 <body>
 <div id="stage"><canvas id="c"></canvas>
 <div id="ui"></div></div>
+<script>(()=>{const S=['ko','en','zh'],pick=v=>{v=String(v||'').toLowerCase();return v.startsWith('ko')?'ko':v.startsWith('zh')?'zh':v?'en':''},Q=new URLSearchParams(location.search).get('lang');let L=S.includes(Q)?Q:'';try{if(L)localStorage.setItem('play.lang',L);else L=localStorage.getItem('play.lang')||''}catch(e){}
+if(!S.includes(L))L=/^(localhost|127\.)/.test(location.hostname)?'ko':pick(navigator.language)||'ko';window.__LANG=L;const H=document.documentElement;H.lang=L==='zh'?'zh-Hans':L;H.dataset.lang=L;
+window.__setLang=v=>{try{localStorage.setItem('play.lang',v)}catch(e){}const u=new URL(location.href);u.searchParams.delete('lang');if(u.href!==location.href)history.replaceState(null,'',u);location.reload()};
+window.__langs=el=>{for(const[v,t]of[['ko','한국어'],['en','English'],['zh','中文']]){const b=document.createElement('button');b.type='button';b.textContent=t;b.lang=v==='zh'?'zh-Hans':v;b.setAttribute('aria-pressed',v===L);b.onclick=e=>{e.stopPropagation();if(v!==L)window.__setLang(v)};el.append(b)}el.setAttribute('role','group');el.setAttribute('aria-label','Language');el.classList.add('langs')};
+const D={"심연 원정대":["Abyss Expedition","深渊远征队"]};if(L!=='ko'){const i=L==='en'?0:1,T=s=>{const k=s.trim();let v=D[k],a=[];if(!v){let n=0;v=D[k.replace(/\d+(?:\.\d+)*/g,m=>(a.push(m),'{'+n+++'}'))]}return v?s.replace(k,()=>v[i].replace(/\{(\d+)\}/g,(m,x)=>a[x])):null},w=document.createTreeWalker(document,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT);let n;while(n=w.nextNode()){if(n.nodeType===3){if(/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))continue;const v=T(n.nodeValue);if(v!==null)n.nodeValue=v}else for(const a of['title','alt','aria-label','placeholder','data-key']){const x=n.getAttribute(a);if(x){const v=T(x);if(v!==null)n.setAttribute(a,v)}}}}
+for(const e of document.querySelectorAll('[data-langs]'))window.__langs(e)})();</script>
 </body>
 </html>
